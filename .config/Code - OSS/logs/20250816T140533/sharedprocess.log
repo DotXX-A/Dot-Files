@@ -1,0 +1,5 @@
+2025-08-16 14:05:34.865 [error] Error: ENOENT: no such file or directory, access '/run/user/1000/wayland-0'
+    at async Object.access (node:internal/original-fs/promises:606:10)
+    at async i3 (file:///usr/lib/code/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:116:9334)
+    at async Promise.all (index 1)
+    at async T3.n (file:///usr/lib/code/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:116:59320)

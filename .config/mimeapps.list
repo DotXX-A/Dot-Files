@@ -1,0 +1,7 @@
+[Default Applications]
+x-scheme-handler/discord-831593107883032657=discord-831593107883032657.desktop
+text/plain=code-oss.desktop
+
+[Added Associations]
+text/plain=code-oss.desktop;
+application/xml=code-oss.desktop;

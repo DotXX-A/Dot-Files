@@ -1,0 +1,25 @@
+00:00:00.160358 VirtualBox GUI VM Selector Window 7.2.0 r170228 linux.amd64 (Aug 14 2025 19:02:36) release log
+00:00:00.160359 Log opened 2025-08-15T13:56:51.512805000Z
+00:00:00.160359 Build Type: release
+00:00:00.160361 OS Product: Linux
+00:00:00.160361 OS Release: 6.16.0-zen2-1-zen
+00:00:00.160361 OS Version: #1 ZEN SMP PREEMPT_DYNAMIC Wed, 13 Aug 2025 23:38:36 +0000
+00:00:00.160376 DMI Product Name: HP Laptop 14-dq2xxx
+00:00:00.160379 DMI Product Version: 
+00:00:00.160382 Firmware type: UEFI
+00:00:00.160539 Secure Boot: Disabled
+00:00:00.160563 Host RAM: 7578MB (7.4GB) total, 6460MB (6.3GB) available
+00:00:00.160564 Executable: /usr/lib/virtualbox/VirtualBox
+00:00:00.160565 Process ID: 1437
+00:00:00.160565 Package type: LINUX_64BITS_GENERIC (OSE)
+00:00:00.160582 Qt version: 6.9.1
+00:00:00.161002 GUI: UIMediumEnumerator: Initial medium-enumeration finished!
+00:00:00.166708 GUI: UIMediumEnumerator: Medium-enumeration started...
+00:00:00.583664 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:04.838155 GUI: UIInvisibleWindow::sltFallback: Move event missing. Screen: 0, work area: 682x383 x 800x800
+00:00:04.838162 GUI: UIDesktopWidgetWatchdog::sltHandleHostScreenAvailableGeometryCalculated: Screen 0 work area is actually resized to: 682x383 x 800x800
+00:00:05.272454 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:08.179189 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:08.200893 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:09.098033 GUI: UICommon: Handling aboutToQuit request..
+00:00:10.046420 GUI: UICommon: aboutToQuit request handled!

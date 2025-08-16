@@ -1,0 +1,18 @@
+2025-08-16 14:03:52.654 [info] Extension host with pid 276329 started
+2025-08-16 14:03:52.654 [info] Skipping acquiring lock for /home/dotxx/.config/Code - OSS/User/workspaceStorage/077485cded36cf77e52fe860a582cccc.
+2025-08-16 14:03:52.680 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-08-16 14:03:52.720 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2025-08-16 14:03:52.732 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2025-08-16 14:03:52.754 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2025-08-16 14:03:52.902 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onLanguage:json'
+2025-08-16 14:03:53.711 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-08-16 14:03:53.730 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-08-16 14:03:53.803 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-08-16 14:03:54.050 [info] Eager extensions activated
+2025-08-16 14:03:54.059 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-08-16 14:03:54.070 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-08-16 14:03:54.098 [info] ExtensionService#_doActivateExtension Catppuccin.catppuccin-vsc, startup: false, activationEvent: 'onStartupFinished'
+2025-08-16 14:03:54.106 [info] ExtensionService#_doActivateExtension Catppuccin.catppuccin-vsc-icons, startup: false, activationEvent: 'onStartupFinished'
+2025-08-16 14:03:54.305 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-08-16 14:04:01.836 [info] Extension host terminating: renderer closed the MessagePort
+2025-08-16 14:04:02.084 [info] Extension host with pid 276329 exiting with code 0

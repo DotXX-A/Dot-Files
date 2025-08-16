@@ -1,0 +1,16 @@
+2025-08-15 23:17:28.382 [info] Extension host with pid 25903 started
+2025-08-15 23:17:28.383 [info] Skipping acquiring lock for /home/dotxx/.config/Code - OSS/User/workspaceStorage/077485cded36cf77e52fe860a582cccc.
+2025-08-15 23:17:28.458 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-08-15 23:17:28.524 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-08-15 23:17:28.537 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-08-15 23:17:28.596 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-08-15 23:17:28.741 [info] Eager extensions activated
+2025-08-15 23:17:28.753 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-08-15 23:17:28.756 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-08-15 23:17:28.773 [info] ExtensionService#_doActivateExtension Catppuccin.catppuccin-vsc, startup: false, activationEvent: 'onStartupFinished'
+2025-08-15 23:17:28.779 [info] ExtensionService#_doActivateExtension Catppuccin.catppuccin-vsc-icons, startup: false, activationEvent: 'onStartupFinished'
+2025-08-15 23:17:28.904 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-08-15 23:17:28.910 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-08-15 23:17:28.957 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-08-15 23:18:08.592 [info] Extension host terminating: renderer closed the MessagePort
+2025-08-15 23:18:08.604 [info] Extension host with pid 25903 exiting with code 0

@@ -1,0 +1,87 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "6c8f5c062f0db048a60e08525577dbf2ad72b000bee36d98f0014bbdd4ff7728",
+    "telemetry.devDeviceId": "c1909bfc-8acf-46b8-882d-4cffb74f117c",
+    "backupWorkspaces": {
+        "workspaces": [
+            {
+                "id": "077485cded36cf77e52fe860a582cccc",
+                "configURIPath": "file:///home/dotxx/.config/Code%20-%20OSS/Workspaces/1755155144523/workspace.json"
+            }
+        ],
+        "folders": [],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/dotxx/.config/hypr/Source": "__default__profile__",
+            "file:///home/dotxx/.config/Code%20-%20OSS/Workspaces/1755155144523/workspace.json": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "workspaceIdentifier": {
+                "id": "077485cded36cf77e52fe860a582cccc",
+                "configURIPath": "file:///home/dotxx/.config/Code%20-%20OSS/Workspaces/1755155144523/workspace.json"
+            },
+            "backupPath": "/home/dotxx/.config/Code - OSS/Backups/077485cded36cf77e52fe860a582cccc",
+            "uiState": {
+                "mode": 1,
+                "x": 12,
+                "y": 12,
+                "width": 664,
+                "height": 709
+            }
+        },
+        "openedWindows": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1e1e2e",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cdd6f4",
+            "background": "#1e1e2e",
+            "editorBackground": "#1e1e2e",
+            "titleBarBackground": "#11111b",
+            "titleBarBorder": "rgba(0, 0, 0, 0)",
+            "activityBarBackground": "#11111b",
+            "activityBarBorder": "rgba(0, 0, 0, 0)",
+            "sideBarBackground": "#181825",
+            "sideBarBorder": "rgba(0, 0, 0, 0)",
+            "statusBarBackground": "#11111b",
+            "statusBarBorder": "rgba(0, 0, 0, 0)",
+            "statusBarNoFolderBackground": "#11111b",
+            "windowBorder": "rgba(0, 0, 0, 0)"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 0,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "d14c59ba956592e90d09c42b62322486": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "077485cded36cf77e52fe860a582cccc": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,106 @@
+00:00:00.000513 main     VirtualBox XPCOM Server 7.2.0 r170228 linux.amd64 (Aug 14 2025 19:02:36) release log
+00:00:00.000516 main     Log opened 2025-08-15T13:56:51.415935000Z
+00:00:00.000516 main     Build Type: release
+00:00:00.000518 main     OS Product: Linux
+00:00:00.000518 main     OS Release: 6.16.0-zen2-1-zen
+00:00:00.000519 main     OS Version: #1 ZEN SMP PREEMPT_DYNAMIC Wed, 13 Aug 2025 23:38:36 +0000
+00:00:00.000537 main     DMI Product Name: HP Laptop 14-dq2xxx
+00:00:00.000543 main     DMI Product Version: 
+00:00:00.000547 main     Firmware type: UEFI
+00:00:00.000729 main     Secure Boot: Disabled
+00:00:00.000755 main     Host RAM: 7578MB (7.4GB) total, 6468MB (6.3GB) available
+00:00:00.000758 main     Executable: /usr/lib/virtualbox/VBoxSVC
+00:00:00.000758 main     Process ID: 1454
+00:00:00.000758 main     Package type: LINUX_64BITS_GENERIC (OSE)
+00:00:00.004343 main     IPC socket path: /tmp/.vbox-dotxx-ipc/ipcd
+00:00:00.009158 DCon01   VirtualBox: object creation starts
+00:00:00.009196 DCon01   Home directory: '/home/dotxx/.config/VirtualBox'
+00:00:00.009380 DCon01   Loading settings file "/home/dotxx/.config/VirtualBox/VirtualBox.xml" with version "1.12-linux"
+00:00:00.010109 DCon01   USB: Unknown USB device detected (idVendor: 0x3938, idProduct: 0x1191)
+00:00:00.010193 DCon01   Successfully initialised host USB using sysfs
+00:00:00.015095 DCon01   NetIfAdpCtlOut: VBoxNetAdpCtl: Error while retrieving link speed for wlo1: VBoxNetAdpCtl: ioctl failed: Operation not supported
+00:00:00.015593 DCon01   HostDnsMonitor: initializing
+00:00:00.015675 DCon01   NAT: resolv.conf: nameserver 192.168.1.254
+00:00:00.015683 DCon01   NAT: resolv.conf: FIXME: ignoring IPv6 zone %wlo1
+00:00:00.015686 DCon01   NAT: resolv.conf: nameserver fe80::1
+00:00:00.015698 DCon01   HostDnsMonitor: updating information
+00:00:00.015713 DCon01   HostDnsMonitor: old information
+00:00:00.015715 DCon01     no server entries
+00:00:00.015718 DCon01     no domain set
+00:00:00.015720 DCon01     no search string entries
+00:00:00.015722 DCon01   HostDnsMonitor: new information
+00:00:00.015724 DCon01     server 1: 192.168.1.254
+00:00:00.015727 DCon01     server 2: fe80::1%wlo1
+00:00:00.015729 DCon01     domain: huawei.net
+00:00:00.015732 DCon01     search string 1: huawei.net
+00:00:00.016894 DCon01   VD: VDInit finished with VINF_SUCCESS
+00:00:00.016967 DCon01   ERROR [COM]: aRC=NS_ERROR_FAILURE (0x80004005) aIID={925084b0-625f-422f-a67d-0ede1880a56c} aComponent={SystemPropertiesWrap} aText={Cannot determine default Guest Additions ISO location. Most likely they are not available}, preserve=false aResultDetail=0
+00:00:00.017563 DCon01   Platform architecture set to 'x86'
+00:00:00.018288 DCon01   Loading settings file "/home/dotxx/VirtualBox VMs/windows 10/windows 10.vbox" with version "1.19-linux"
+00:00:00.018525 DCon01   Platform architecture set to 'x86'
+00:00:00.018946 DCon01   VirtualBox: object created
+00:00:00.534824 DCon04   ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:00.620223 DCon04   ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Saved)}, preserve=false aResultDetail=0
+00:00:00.854752 DCon05   Saving settings file "/home/dotxx/.config/VirtualBox/VirtualBox.xml" with version "1.12-linux"
+00:00:00.863165 DCon05   Finished saving settings file "/home/dotxx/.config/VirtualBox/VirtualBox.xml"
+00:00:04.222131 DCon05   Launched VM: 67129504 pid: 1525 (0x5f5) frontend: GUI/Qt name: windows 10
+00:00:04.228743 DCon02   ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:04.237502 DCon02   ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Saved)}, preserve=false aResultDetail=0
+00:00:04.353982 DCon06   Platform architecture set to 'x86'
+00:00:04.367608 DCon05   ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:04.378717 DCon09   ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Saved)}, preserve=false aResultDetail=0
+00:00:04.746093 DCon09   ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={70401eef-c8e9-466b-9660-45cb3e9979e4} aComponent={ExtPackManagerWrap} aText={No extension pack by the name 'Oracle VirtualBox Extension Pack' was found}, preserve=false aResultDetail=0
+00:00:04.774667 DCon09   ERROR [COM]: aRC=NS_ERROR_FAILURE (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:04.837892 DCon03   ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:04.845803 DCon03   ERROR [COM]: aRC=NS_ERROR_FAILURE (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:04.858232 DCon03   ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Restoring)}, preserve=false aResultDetail=0
+00:00:04.913638 DCon06   ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:04.914333 DCon06   ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:04.915000 DCon06   ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:04.915833 DCon06   HostDnsMonitorProxy::GetDomainName: huawei.net
+00:00:04.915924 DCon06   HostDnsMonitorProxy::GetNameServers:
+00:00:04.915929 DCon06     name server 1: 192.168.1.254
+00:00:04.915932 DCon06     name server 2: fe80::1%wlo1
+00:00:04.916174 DCon06   HostDnsMonitorProxy::GetSearchStrings:
+00:00:04.916180 DCon06     search string 1: huawei.net
+00:00:05.183623 DCon06   Saving settings file "/home/dotxx/VirtualBox VMs/windows 10/windows 10.vbox" with version "1.19-linux"
+00:00:05.194230 DCon06   Finished saving settings file "/home/dotxx/VirtualBox VMs/windows 10/windows 10.vbox"
+00:00:05.194434 DCon07   Saving settings file "/home/dotxx/.config/VirtualBox/VirtualBox.xml" with version "1.12-linux"
+00:00:05.200361 DCon07   Finished saving settings file "/home/dotxx/.config/VirtualBox/VirtualBox.xml"
+00:00:05.212607 DCon05   ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:05.223651 DCon02   ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Restoring)}, preserve=false aResultDetail=0
+00:00:06.895451 DCon02   Saving settings file "/home/dotxx/.config/VirtualBox/VirtualBox.xml" with version "1.12-linux"
+00:00:06.901286 DCon02   Finished saving settings file "/home/dotxx/.config/VirtualBox/VirtualBox.xml"
+00:00:08.059711 DCon02   Saving settings file "/home/dotxx/VirtualBox VMs/windows 10/windows 10.vbox" with version "1.19-linux"
+00:00:08.065032 DCon02   Finished saving settings file "/home/dotxx/VirtualBox VMs/windows 10/windows 10.vbox"
+00:00:08.070138 DCon04   Saving settings file "/home/dotxx/VirtualBox VMs/windows 10/windows 10.vbox" with version "1.19-linux"
+00:00:08.075471 DCon04   Finished saving settings file "/home/dotxx/VirtualBox VMs/windows 10/windows 10.vbox"
+00:00:08.095258 DCon04   ERROR [COM]: aRC=NS_ERROR_FAILURE (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:08.108659 DCon14   Saving settings file "/home/dotxx/VirtualBox VMs/windows 10/windows 10.vbox" with version "1.19-linux"
+00:00:08.115414 DCon14   Finished saving settings file "/home/dotxx/VirtualBox VMs/windows 10/windows 10.vbox"
+00:00:08.160898 DCon05   ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:08.177660 DCon05   ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:00:08.452603 DCon05   Saving settings file "/home/dotxx/.config/VirtualBox/VirtualBox.xml" with version "1.12-linux"
+00:00:08.457618 DCon05   Finished saving settings file "/home/dotxx/.config/VirtualBox/VirtualBox.xml"
+00:00:10.147048 DCon13   ERROR [COM]: aRC=NS_ERROR_FAILURE (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:10.277279 DCon13   Saving settings file "/home/dotxx/VirtualBox VMs/windows 10/windows 10.vbox" with version "1.19-linux"
+00:00:10.282593 DCon13   Finished saving settings file "/home/dotxx/VirtualBox VMs/windows 10/windows 10.vbox"
+00:00:12.362166 DCon06   ERROR [COM]: aRC=NS_ERROR_FAILURE (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:01:08.103200 USBPROXY USBProxyBackendLinux: Device 05ac:12a8 (sysfs:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-2//device:/dev/vboxusb/001/005) isn't accessible. giving udev a few seconds to fix this...
+00:30:08.640738 MainPower Host suspending: Paused 1 VMs
+00:30:08.652050 DCon16   ERROR [COM]: aRC=NS_ERROR_FAILURE (0x80004005) aIID={83cfdc66-4f20-4569-ad39-8722f7d472b3} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:30:08.776728 dns-monitor HostDnsMonitor: updating information
+00:30:08.776780 dns-monitor HostDnsMonitor: old information
+00:30:08.776785 dns-monitor   server 1: 192.168.1.254
+00:30:08.776792 dns-monitor   server 2: fe80::1%wlo1
+00:30:08.776796 dns-monitor   domain: huawei.net
+00:30:08.776799 dns-monitor   search string 1: huawei.net
+00:30:08.776804 dns-monitor HostDnsMonitor: new information
+00:30:08.776807 dns-monitor   no server entries
+00:30:08.776811 dns-monitor   no domain set
+00:30:08.776814 dns-monitor   no search string entries
+00:30:08.777644 DCon16   HostDnsMonitorProxy::GetDomainName: no domain set
+00:30:08.777843 DCon16   HostDnsMonitorProxy::GetNameServers:
+00:30:08.777863 DCon16     no name server entries
+00:30:08.778047 DCon16   HostDnsMonitorProxy::GetSearchStrings:
+00:30:08.778057 DCon16     no search string entries

@@ -1,0 +1,6 @@
+{
+    "workbench.colorTheme": "Catppuccin Mocha",
+    "security.workspace.trust.untrustedFiles": "open",
+    "workbench.iconTheme": "catppuccin-mocha",
+    "editor.minimap.enabled": false
+}
